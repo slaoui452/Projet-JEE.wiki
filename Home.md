@@ -1,0 +1,5 @@
+# L'objectif de ce projet est de pouvoir gérer les absences.
+
+###       - Le professeur a accès a tous les groupes relies aux cours dans lesquels il intervient. 
+###       - Le professeur génère un QR code que les étudiants scannent et envoient pour signaler leurs présences. C'est au professeur de valider la liste avant enregistrement dans la base de données. 
+###       - L'étudiant pour avoir un récapitulatif de ces présences.
